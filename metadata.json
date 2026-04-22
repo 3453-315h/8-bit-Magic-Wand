@@ -1,0 +1,5 @@
+{
+  "name": "8-bit Magic Wand",
+  "description": "Detect the precise location of comic speech bubbles and text, extracting of said text and translating of said text and then masking of that text, and replacing of that text into the bubble.",
+  "requestFramePermissions": []
+}
